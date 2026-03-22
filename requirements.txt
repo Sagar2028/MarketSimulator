@@ -1,0 +1,5 @@
+# Project requirements
+# No external dependencies - uses Python standard library only
+
+pytest>=7.0.0
+pytest-cov>=3.0.0
